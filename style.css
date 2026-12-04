@@ -1010,7 +1010,7 @@ button {
   position: relative;
   overflow: hidden;
   padding: 112px 0 88px;
-  color: #290024;
+  color: var(--midnight-violet);
   background:
     radial-gradient(
       circle at 8% 12%,
