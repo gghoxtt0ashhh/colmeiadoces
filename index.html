@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Colmeia Doces: brownies, docinhos e um cardápio especial de Natal. Feitos para presentear, surpreender e se apaixonar.">
+    <title>Colmeia Doces | Doces artesanais e Cardápio de Natal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="site-header" id="inicio">
+        <div class="container nav-wrapper">
+            <a class="brand" href="#inicio" aria-label="Colmeia Doces - início">
+                <img src="images/logo.png" alt="Logo Colmeia Doces">
+                <span>Colmeia <strong>Doces</strong></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#natal">Natal</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#como-pedir">Como pedir</a>
+                <a class="nav-order" data-whatsapp href="#">Fazer pedido</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="honeycomb-decoration honeycomb-left" aria-hidden="true"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">DOCES ARTESANAIS • FEITOS COM CARINHO</p>
+                    <h1>Um pedacinho de carinho em <em>cada doce.</em></h1>
+                    <p class="hero-text">
+                        Feitos para presentear, surpreender e se apaixonar.
+                        Descubra brownies, docinhos, bolos e outras delícias preparados artesanalmente para transformar momentos simples em memórias doces.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="button button-dark" data-whatsapp href="#">
+                            Fazer meu pedido <span>↗</span>
+                        </a>
+                        <a class="text-link" href="#produtos">Conhecer os doces <span>↓</span></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image-frame">
+                        <img
+                            src="images/brownie3.jpg"
+                            alt="Brownies artesanais de chocolate"
+                        >
+                        <div class="image-label">
+                            <span>feito</span>
+                            <strong>artesanalmente</strong>
+                        </div>
+                    </div>
+
+                    <div class="gold-seal" aria-hidden="true">
+                        <span>COLMEIA</span>
+                        <strong>DOCES</strong>
+                        <small>♥ ARTESANAL ♥</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro-strip">
+            <div class="container intro-grid">
+                <p>Pequenos detalhes fazem<br><em>grandes momentos.</em></p>
+                <div class="intro-copy">
+                    <span class="tiny-number">01</span>
+                    <p>Da nossa cozinha para a sua celebração, cada receita é preparada em pequenos lotes para manter aquele sabor de feito em casa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section" id="produtos">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">NOSSO CARDÁPIO</p>
+                        <h2>Escolha seu <em>favorito.</em></h2>
+                    </div>
+                    <p class="section-description">
+                        Brownies, docinhos, bolos, salgados e outras delícias preparadas para diferentes ocasiões.
+                    </p>
+                </div>
+
+                <div class="category-tabs" role="tablist" aria-label="Categorias de produtos">
+                    <button class="category-tab active" data-category="todos" role="tab">Todos</button>
+                    <button class="category-tab" data-category="brownies" role="tab">Brownies</button>
+                    <button class="category-tab" data-category="docinhos" role="tab">Docinhos</button>
+                    <button class="category-tab" data-category="salgados" role="tab">Salgados</button>
+                    <button class="category-tab" data-category="bolos" role="tab">Bolos</button>
+                    <button class="category-tab" data-category="doces" role="tab">Outros doces</button>
+                </div>
+
+                <div class="products-grid" id="products-grid"></div>
+            </div>
+        </section>
+
+
+        <section class="christmas-section" id="natal">
+            <div class="christmas-top-decoration" aria-hidden="true">✦　✧　✦</div>
+            <div class="container">
+                <div class="christmas-heading">
+                    <p class="christmas-eyebrow">UMA EDIÇÃO ESPECIAL • 2026</p>
+                    <h2>O Natal fica mais doce <em>na Colmeia.</em></h2>
+                    <p>Receitas especiais para compartilhar, presentear e deixar a sua celebração ainda mais gostosa.</p>
+                    <span class="christmas-deadline">ENCOMENDAS ATÉ <strong>20 DE DEZEMBRO</strong></span>
+                </div>
+
+                <div class="christmas-grid" id="christmas-grid"></div>
+
+                <div class="christmas-payment">
+                    <div class="payment-heading">
+                        <span class="payment-kicker">ANTES DE RESERVAR</span>
+                        <h3>Um combinado importante.</h3>
+                    </div>
+                    <div class="payment-copy">
+                        <p>O pedido é reservado mediante o pagamento de pelo menos <strong>50% do valor total</strong>.</p>
+                        <p>Aceitamos <strong>PIX e cartão de crédito</strong>. Também é possível pagar com cartão por link, com acréscimo da taxa da maquineta sobre o valor.</p>
+                    </div>
+                    <a class="christmas-main-button" data-whatsapp href="#">Reservar pelo WhatsApp <span>↗</span></a>
+                </div>
+                <p class="christmas-image-note">Imagens ilustrativas. As fotos dos produtos serão atualizadas assim que estiverem disponíveis.</p>
+            </div>
+        </section>
+
+        <section class="gift-section">
+            <div class="container gift-grid">
+                <div class="gift-image">
+                    <img
+                        src="images/bolo2.jpg"
+                        alt="Doce artesanal decorado"
+                    >
+                    <span class="vertical-note">UM MIMO PARA ALGUÉM ESPECIAL</span>
+                </div>
+
+                <div class="gift-content">
+                    <p class="eyebrow">PARA PRESENTEAR</p>
+                    <h2>Porque alguns momentos merecem um pouco mais de <em>doçura.</em></h2>
+                    <p>
+                        Um aniversário, uma conquista, um encontro ou simplesmente
+                        aquela vontade de dizer “pensei em você”. Nossos doces podem
+                        fazer parte desses pequenos grandes momentos.
+                    </p>
+                    <a class="button button-outline" data-whatsapp href="#">
+                        Quero presentear <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="sobre">
+            <div class="container about-grid">
+                <div class="about-heading">
+                    <p class="eyebrow">A COLMEIA</p>
+                    <h2>Feito à mão.<br><em>Feito com intenção.</em></h2>
+                </div>
+
+                <div class="about-text">
+                    <p class="large-copy">
+                        A Colmeia Doces nasceu para transformar receitas artesanais
+                        em momentos que ficam.
+                    </p>
+                    <p>
+                        Este texto é provisório e pode ser substituído pela história
+                        real da marca. Aqui podemos contar como a Colmeia começou,
+                        quem está por trás dos doces e o que torna cada receita especial.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-section" id="como-pedir">
+            <div class="container">
+                <div class="section-heading centered">
+                    <p class="eyebrow">SEM COMPLICAÇÃO</p>
+                    <h2>Como <em>pedir?</em></h2>
+                </div>
+
+                <div class="steps-grid">
+                    <article class="step">
+                        <span class="step-number">01</span>
+                        <div>
+                            <h3>Escolha seus doces</h3>
+                            <p>Encontre seus favoritos no nosso cardápio.</p>
+                        </div>
+                    </article>
+
+                    <article class="step">
+                        <span class="step-number">02</span>
+                        <div>
+                            <h3>Chame no WhatsApp</h3>
+                            <p>Clique no botão de pedido e fale diretamente conosco.</p>
+                        </div>
+                    </article>
+
+                    <article class="step">
+                        <span class="step-number">03</span>
+                        <div>
+                            <h3>Combine os detalhes</h3>
+                            <p>Quantidade, data, entrega ou retirada e outros detalhes.</p>
+                        </div>
+                    </article>
+
+                    <article class="step">
+                        <span class="step-number">04</span>
+                        <div>
+                            <h3>Receba sua doçura</h3>
+                            <p>Agora é só aproveitar, compartilhar e se apaixonar.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="instagram-section">
+            <div class="container instagram-inner">
+                <div>
+                    <p class="eyebrow">SIGA A COLMEIA</p>
+                    <h2>Doces, bastidores<br>e <em>momentos.</em></h2>
+                </div>
+                <a class="button button-dark" id="instagram-link" href="#" target="_blank" rel="noopener noreferrer">
+                    @colmeia.doces <span>↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="#inicio">
+                    <img src="images/logo.png" alt="Logo Colmeia Doces">
+                    <span>Colmeia <strong>Doces</strong></span>
+                </a>
+                <p>Feitos para presentear, surpreender e se apaixonar.</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <span>MENU</span>
+                    <a href="#produtos">Produtos</a>
+                <a href="#natal">Natal</a>
+                    <a href="#sobre">Sobre nós</a>
+                    <a href="#como-pedir">Como pedir</a>
+                </div>
+
+                <div>
+                    <span>CONTATO</span>
+                    <a data-whatsapp href="#">WhatsApp</a>
+                    <a href="#natal">Cardápio de Natal</a>
+                    <a id="footer-instagram" href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© <span id="year"></span> Colmeia Doces</span>
+            <span>Feito com carinho.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
